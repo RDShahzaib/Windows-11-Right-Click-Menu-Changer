@@ -1,0 +1,1 @@
+# Win11_Context_Menu_Manager.bat
