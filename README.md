@@ -1,16 +1,16 @@
-# Windows 11 Context Menu Manager
+# Windows 11 Right-Click Menu Changer
 
-A simple interactive Windows batch utility to switch between the Windows 11 default context menu and the classic Windows 10-style right-click menu.
+A simple interactive Windows batch utility for switching between the Windows 11 default right-click menu and the classic Windows 10-style menu.
 
 ## Download
 
-[**Download Win11_Context_Menu_Manager.bat**](./Win11_Context_Menu_Manager.bat)
+[**Download Windows-11-Right-Click-Menu-Changer.bat**](./Windows-11-Right-Click-Menu-Changer.bat)
 
-On GitHub, open the BAT file and select **Raw** or **Download raw file** to save it.
+This is a Windows `.bat` script. Download it to a Windows 11 PC and run it to open the menu.
 
 ## Menu options
 
-1. **Enable Windows 10 classic right-click menu** — creates the classic-menu registry override for the current Windows account.
+1. **Enable Windows 10 classic right-click menu** — applies the classic-menu registry override for the current Windows account.
 2. **Restore Windows 11 default right-click menu** — removes that override.
 3. **Check current setting** — reports whether the override is present.
 4. **Exit**
@@ -19,11 +19,11 @@ The utility asks for Y/N confirmation before registry changes and separately ask
 
 ## How to use
 
-1. Download `Win11_Context_Menu_Manager.bat`.
-2. Double-click the downloaded BAT file. Administrator rights are not normally required; it modifies only the current user's `HKEY_CURRENT_USER` registry hive.
-3. Choose option **1** to enable the classic menu or option **2** to restore the Windows 11 menu.
+1. Download `Windows-11-Right-Click-Menu-Changer.bat`.
+2. Double-click the BAT file. Administrator rights are not normally required; it modifies only the current user's `HKEY_CURRENT_USER` registry hive.
+3. Choose option **1** to enable the classic Windows 10-style menu or option **2** to restore the Windows 11 default menu.
 4. Confirm with **Y**.
-5. Choose **Y** to restart Explorer immediately, or **N** to restart it later/sign out and back in.
+5. Choose **Y** to restart Explorer immediately, or **N**** to restart it later or sign out and back in.
 
 ## Registry details
 
